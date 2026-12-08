@@ -1,20 +1,21 @@
 class Solution {
     public int firstUniqChar(String s) {
-        int len = s.length();
-        Map<Character, Integer> counts = new HashMap<>();
-
-        for(int i = 0; i < len; i++){
-            char c = s.charAt(i);
-            counts.put(c, counts.getOrDefault(c,0)+1);
+        
+        if(s == null | s.trim().isEmpty()){
+            return - 1;
         }
 
-        for(int i = 0; i < len; i++){
-            char c = s.charAt(i);
-            if(counts.get(c) == 1){
+        Map<Character, Integer> seen = new HashMap<>();
+        for(char c : s.toCharArray()){
+            int count = seen.getOrDefault(c,0)+1;
+            seen.put(c, count);
+        }
+
+        for(int i = 0; i < s.length(); i++){
+            if(seen.get(s.charAt(i)) == 1){
                 return i;
             }
         }
-
         return -1;
     }
 }
