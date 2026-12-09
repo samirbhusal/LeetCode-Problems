@@ -1,8 +1,5 @@
-# [While Loop](https://www.geeksforgeeks.org/problems/while-loop/1)
+# [While Loop](https://www.geeksforgeeks.org/problems/while-loop/1?source=dsa-step-by-step-learning)
 ## Easy
-Given a number x, print the numbers from x to 0 in decreasing order in a single line. 
-Examples: 
-Input: x = 3
-Output: 3 2 1 0
-Explanation: Numbers in decreasing order from 3 are 3 2 1 0.
-Input: x = 5Output: 5 4 3 2 1 0Explanation: Numbers in decreasing order from 5 are 5 4 3 2 1 0.
+Given a number n, print all numbers from 0 to n in increasing order in a single line using a while loop.Examples: Input: n = 3
+Output: 0 1 2 3
+Explanation: Numbers from 0 to 3 in increasing order are 0 1 2 3.Input: n = 5Output: 0 1 2 3 4 5Explanation: Numbers from 0 to 5 in increasing order are 0 1 2 3 4 5.
