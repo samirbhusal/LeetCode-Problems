@@ -1,0 +1,3 @@
+# [Reverse a Stack](https://www.geeksforgeeks.org/problems/reverse-a-stack/1?source=dsa-step-by-step-learning)
+## Medium
+Given a stack st[], reverse the order of its elements. The input array represents the stack from bottom to top, where the last element is the top. Print the reversed stack from bottom to top.Examples:Input: st[] = [1, 2, 3, 4]Output: [4, 3, 2, 1]Explanation: After reversing, the old top is at the bottom and the old bottom is the new top.Input: st[] = [3, 2, 1]Output: [1, 2, 3]Explanation: After reversing, the old top is at the bottom and the old bottom is the new top.
