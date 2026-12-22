@@ -5,11 +5,9 @@ class Solution {
             return;
         }
         
-        Stack<Integer> reversed = new Stack<>();
+        List<Integer> reversed = new ArrayList<>(st);
         
-       while(!st.isEmpty()){
-           reversed.push(st.pop());
-       }
+        Collections.reverse(reversed);
         
         st.clear();
         st.addAll(reversed);
