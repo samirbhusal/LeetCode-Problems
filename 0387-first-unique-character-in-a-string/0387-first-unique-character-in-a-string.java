@@ -8,10 +8,7 @@ class Solution {
         } 
 
         for(int i = 0; i < s.length(); i++){
-            char c = s.charAt(i);
-            int count = map.getOrDefault(c,0);
-
-            if(count == 1){
+            if(map.getOrDefault(s.charAt(i),0) == 1){
                 return i;
             }
         }
